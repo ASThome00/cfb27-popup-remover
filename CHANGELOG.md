@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.2 – 2026-12-21
+- Rebuilt for the **December 10, 2026 title update**. EA changed `common/ui/node_com/scriptpod.ast`; the other three files are byte-identical to November 17. All four re-exported from the update and rebuilt with the same edits. No functional changes.
+
 ## 1.2.1 – 2026-11-20
 - Rebuilt for the **November 17, 2026 title update**. EA changed `common/ui/node_com/main.ast` (two numeric constants in its script data, away from the code this mod adds); the other three files are byte-identical to October 29. All four re-exported from the update and rebuilt with the same edits at the same offsets (145869 / 346401 / 1052596; class overrides appended at the same positions). No functional changes.
 
